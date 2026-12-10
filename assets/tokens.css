@@ -1,0 +1,93 @@
+/* Sherwood Park Local — Production Design Tokens (v2.0)
+ * Measured from punchdrink.com + broadsheet.com.au/melbourne
+ * Fonts: Fraunces (SOFT 50, WONK 1), DM Sans, IBM Plex Mono
+ */
+
+:root {
+  /* Surfaces & Paper */
+  --spl-paper: #ffffff;
+  --spl-surface: #f4f4f2;
+  --spl-cobalt: #1e165f;
+  --spl-cobalt-hover: #2a207d;
+  --spl-cobalt-tint: #eef1fa;
+
+  /* Ink & Hierarchy */
+  --spl-ink: #111111;
+  --spl-ink-body: #333333;
+  --spl-ink-muted: #595959;
+  --spl-ink-inverse: #ffffff;
+
+  /* Brand Signal Vermilion */
+  --spl-vermilion: #ec3723;
+  --spl-vermilion-aa: #c82412;
+  --spl-vermilion-hover: #a51c0d;
+  --spl-vermilion-tint: #fef2f0;
+
+  /* Hairlines & Rules */
+  --spl-border: #dadad6;
+  --spl-border-subtle: rgba(17, 17, 17, 0.14);
+  --spl-border-strong: #111111;
+  --spl-border-vermilion: #ec3723;
+
+  /* Typography */
+  --spl-font-display: 'Fraunces', Georgia, serif;
+  --spl-font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --spl-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --spl-display-axes: "SOFT" 50, "WONK" 1;
+
+  /* Scale */
+  --spl-text-hero: clamp(2.25rem, 4.6vw, 3.5rem);
+  --spl-text-h1: clamp(1.75rem, 3vw, 2.25rem);
+  --spl-text-section: 1.625rem;
+  --spl-text-card: 1.375rem;
+  --spl-text-body: 1rem;
+  --spl-text-small: 0.875rem;
+  --spl-text-stamp: 0.6875rem;
+
+  /* Sharp Print Geometry */
+  --spl-radius-sharp: 0px;
+  --spl-radius-subtle: 2px;
+  --spl-radius-pill: 9999px;
+
+  /* Spacing & Layout */
+  --spl-space-1: 4px;
+  --spl-space-2: 8px;
+  --spl-space-3: 12px;
+  --spl-space-4: 16px;
+  --spl-space-5: 20px;
+  --spl-space-6: 24px;
+  --spl-space-8: 32px;
+  --spl-space-12: 48px;
+  --spl-space-16: 64px;
+  --spl-container: 1220px;
+
+  /* Motion */
+  --spl-ease: cubic-bezier(0.17, 0.67, 0.38, 0.91);
+  --spl-duration-fast: 180ms;
+  --spl-duration-base: 300ms;
+
+  /* Focus Ring */
+  --spl-focus-ring: 2px solid var(--spl-cobalt);
+  --spl-focus-offset: 2px;
+}
+
+[data-theme="dark"] {
+  --spl-paper: #11101c;
+  --spl-surface: #1a192a;
+  --spl-cobalt: #271e78;
+  --spl-cobalt-hover: #352a99;
+  --spl-cobalt-tint: #1d1b36;
+  --spl-ink: #f7f6f2;
+  --spl-ink-body: #d8d6e2;
+  --spl-ink-muted: #b8b6c8;
+  --spl-ink-inverse: #ffffff;
+  --spl-vermilion: #ff5a47;
+  --spl-vermilion-aa: #ff6957;
+  --spl-vermilion-hover: #ec3723;
+  --spl-vermilion-tint: rgba(255, 90, 71, 0.14);
+  --spl-border: #2e2c44;
+  --spl-border-subtle: rgba(247, 246, 242, 0.16);
+  --spl-border-strong: #f7f6f2;
+  --spl-border-vermilion: #ff5a47;
+  --spl-focus-ring: 2px solid #ff5a47;
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-label="Featured in Sherwood Park Local — Official 2026 Storefront Seal">
+  <defs>
+    <path id="topArc" d="M 38,100 A 62,62 0 1,1 162,100"/>
+    <path id="botArc" d="M 31,100 A 69,69 0 0,0 169,100"/>
+  </defs>
+  <!-- Outer 16-lobe scalloped vintage civic seal -->
+  <path d="M 82.93 14.19 A 18.2 18.2 0 0 1 117.07 14.19 A 18.2 18.2 0 0 1 148.61 27.25 A 18.2 18.2 0 0 1 172.75 51.39 A 18.2 18.2 0 0 1 185.81 82.93 A 18.2 18.2 0 0 1 185.81 117.07 A 18.2 18.2 0 0 1 172.75 148.61 A 18.2 18.2 0 0 1 148.61 172.75 A 18.2 18.2 0 0 1 117.07 185.81 A 18.2 18.2 0 0 1 82.93 185.81 A 18.2 18.2 0 0 1 51.39 172.75 A 18.2 18.2 0 0 1 27.25 148.61 A 18.2 18.2 0 0 1 14.19 117.07 A 18.2 18.2 0 0 1 14.19 82.93 A 18.2 18.2 0 0 1 27.25 51.39 A 18.2 18.2 0 0 1 51.39 27.25 A 18.2 18.2 0 0 1 82.93 14.19 Z" fill="#1E165F" stroke="#FFFFFF" stroke-width="2.5"/>
+  <!-- Crisp inner paper ring & vermilion press frame -->
+  <circle cx="100" cy="100" r="81" fill="#FFFFFF" stroke="#EC3723" stroke-width="2.5"/>
+  <circle cx="100" cy="100" r="75" fill="none" stroke="#1E165F" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+  <!-- Curved perimeter typography -->
+  <text fill="#1E165F" font-family="DM Sans, -apple-system, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.8">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">FEATURED IN</textPath>
+  </text>
+  <text fill="#C82412" font-family="DM Sans, -apple-system, sans-serif" font-size="8.6" font-weight="700" letter-spacing="2.0">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">STRATHCONA COUNTY</textPath>
+  </text>
+  <!-- Center vermilion editorial press ribbon + wordmark -->
+  <rect x="26" y="74" width="148" height="52" fill="#EC3723"/>
+  <rect x="29.5" y="77.5" width="141" height="45" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.72"/>
+  <text x="100" y="96" fill="#FFFFFF" font-family="Fraunces, Georgia, serif" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="-0.2">Sherwood Park</text>
+  <text x="100" y="114" fill="#FFFFFF" font-family="DM Sans, -apple-system, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="3.8">LOCAL</text>
+  <!-- Flanking dots & scarcity year stamp -->
+  <circle cx="42" cy="58" r="2.2" fill="#EC3723"/>
+  <circle cx="158" cy="58" r="2.2" fill="#EC3723"/>
+  <text x="100" y="143" fill="#1E165F" font-family="IBM Plex Mono, monospace" font-size="8.5" font-weight="500" text-anchor="middle" letter-spacing="1.6">TOP 2 · 2026</text>
+</svg>
