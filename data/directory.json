@@ -1,14 +1,14 @@
 {
   "summary": {
-    "updated": "December 9, 2026",
+    "updated": "December 10, 2026",
     "total_raw_inspected": 3643,
-    "total_clean_businesses": 1348,
-    "total_removals_logged": 2295,
+    "total_clean_businesses": 1337,
+    "total_removals_logged": 2306,
     "removals_by_reason": {
       "outside-county": 122,
       "closed": 0,
       "duplicate": 316,
-      "junk": 1857
+      "junk": 1868
     },
     "categories": [
       {
@@ -33,7 +33,7 @@
         "group": "Home Services & Trades",
         "tier": "sponsor",
         "intro": "Licensed Sherwood Park and Strathcona County electricians for panel upgrades, EV chargers, wiring, and residential service calls.",
-        "count": 16
+        "count": 14
       },
       {
         "slug": "landscaping-snow",
@@ -41,7 +41,7 @@
         "group": "Home Services & Trades",
         "tier": "sponsor",
         "intro": "Yard maintenance, winter snow clearing, arborists, and landscape design crews serving Sherwood Park and rural acreages.",
-        "count": 21
+        "count": 18
       },
       {
         "slug": "renovations-contractors",
@@ -49,7 +49,7 @@
         "group": "Home Services & Trades",
         "tier": "sponsor",
         "intro": "Home builders, kitchen and bath renovators, carpenters, flooring installers, painters, and residential general contractors in Strathcona County.",
-        "count": 39
+        "count": 37
       },
       {
         "slug": "concrete-driveways",
@@ -57,7 +57,7 @@
         "group": "Home Services & Trades",
         "tier": "sponsor",
         "intro": "Concrete flatwork, foundations, driveways, garages, and paving contractors working across Sherwood Park and Strathcona County.",
-        "count": 7
+        "count": 6
       },
       {
         "slug": "cleaning-junk-removal",
@@ -73,7 +73,7 @@
         "group": "Home Services & Trades",
         "tier": "sponsor",
         "intro": "Independent mechanics, tire shops, auto glass, body shops, and car washes across Sherwood Park.",
-        "count": 80
+        "count": 78
       },
       {
         "slug": "real-estate-mortgage",
@@ -89,7 +89,7 @@
         "group": "Home Services & Trades",
         "tier": "sponsor",
         "intro": "Local CPA firms, bookkeepers, tax preparers, and independent insurance brokerages in Sherwood Park.",
-        "count": 53
+        "count": 52
       },
       {
         "slug": "dentists-orthodontists",
@@ -215,7 +215,7 @@
     "zones": [
       {
         "name": "Emerald Hills",
-        "count": 167
+        "count": 166
       },
       {
         "name": "Lakeland Ridge",
@@ -227,11 +227,11 @@
       },
       {
         "name": "Baseline/Wye Corridor",
-        "count": 705
+        "count": 699
       },
       {
         "name": "Broadmoor",
-        "count": 115
+        "count": 114
       },
       {
         "name": "Mills Haven",
@@ -251,7 +251,7 @@
       },
       {
         "name": "Rural Strathcona County",
-        "count": 136
+        "count": 133
       }
     ]
   },
@@ -273,8 +273,8 @@
       "claimed": false
     },
     {
-      "id": "360-fitness-ltd-gyms-youth-s",
-      "name": "360 Fitness Ltd.",
+      "id": "360-fitness-gyms-youth-s",
+      "name": "360 Fitness",
       "category": "gyms-youth-sports",
       "zone": "Baseline/Wye Corridor",
       "address": "208 Sioux Rd",
@@ -545,22 +545,6 @@
       "claimed": false
     },
     {
-      "id": "abhay-trucking-inc-auto-repair",
-      "name": "Abhay Trucking Inc.",
-      "category": "auto-repair-tires",
-      "zone": "Broadmoor",
-      "address": "8623 13 St",
-      "phone": "780-297-1149",
-      "website": "https://www.abhaytrucking.com/",
-      "hours": "",
-      "blurb": "Automotive repair, tires, or vehicle care shop in Broadmoor.",
-      "lat": 53.52091,
-      "lon": -113.35928,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
       "id": "about-dem-brows-salons-barbe",
       "name": "About Dem Brows",
       "category": "salons-barbers-spas",
@@ -705,8 +689,8 @@
       "claimed": false
     },
     {
-      "id": "acton-financial-inc-accountants",
-      "name": "ActOn Financial Inc.",
+      "id": "acton-financial-accountants",
+      "name": "ActOn Financial",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "140, 363 Sioux Rd",
@@ -786,7 +770,7 @@
     },
     {
       "id": "affinity-dental-dentists-ort",
-      "name": "AFFINITY DENTAL",
+      "name": "Affinity Dental",
       "category": "dentists-orthodontists",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -833,8 +817,8 @@
       "claimed": false
     },
     {
-      "id": "akenside-kennels-2011-ltd-vets-pet-gro",
-      "name": "Akenside Kennels 2011 Ltd.",
+      "id": "akenside-kennels-vets-pet-gro",
+      "name": "Akenside Kennels",
       "category": "vets-pet-grooming",
       "zone": "Rural Strathcona County",
       "address": "23037 TWP Rd 534",
@@ -849,8 +833,8 @@
       "claimed": false
     },
     {
-      "id": "al-s-restoration-body-work-ltd-landscaping",
-      "name": "Al's Restoration & Body Work Ltd.",
+      "id": "al-s-restoration-body-work-landscaping",
+      "name": "Al's Restoration & Body Work",
       "category": "landscaping-snow",
       "zone": "Baseline/Wye Corridor",
       "address": "21568 Wye Rd",
@@ -897,22 +881,6 @@
       "claimed": false
     },
     {
-      "id": "alberta-coach-chassis-ltd-auto-repair",
-      "name": "Alberta Coach & Chassis Ltd",
-      "category": "auto-repair-tires",
-      "zone": "Rural Strathcona County",
-      "address": "54071 RNG Rd 221",
-      "phone": "780-998-2736",
-      "website": "",
-      "hours": "",
-      "blurb": "Automotive repair, tires, or vehicle care shop in Rural Strathcona County.",
-      "lat": 53.64156,
-      "lon": -113.12259,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
       "id": "alberta-dry-cleaners-cleaning-jun",
       "name": "Alberta Dry Cleaners",
       "category": "cleaning-junk-removal",
@@ -924,22 +892,6 @@
       "blurb": "Cleaning, laundry, or hauling service serving Sherwood Heights.",
       "lat": 53.51347,
       "lon": -113.32859,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
-      "id": "alberta-rebar-placers-ltd-concrete-dri",
-      "name": "Alberta Rebar Placers Ltd.",
-      "category": "concrete-driveways",
-      "zone": "Baseline/Wye Corridor",
-      "address": "21541 Wye Rd",
-      "phone": "780-922-1023",
-      "website": "",
-      "hours": "",
-      "blurb": "Concrete flatwork, foundations, and driveway contractor serving Baseline/Wye Corridor.",
-      "lat": 53.51109,
-      "lon": -113.08692,
       "source": "Strathcona County Open Data",
       "featured": false,
       "claimed": false
@@ -978,7 +930,7 @@
     },
     {
       "id": "alitaya-local-retail",
-      "name": "ALITAYA",
+      "name": "Alitaya",
       "category": "local-retail-boutiques",
       "zone": "Mills Haven",
       "address": "Mills Haven, Sherwood Park, AB",
@@ -1009,8 +961,8 @@
       "claimed": false
     },
     {
-      "id": "all-rock-contracting-ltd-renovations",
-      "name": "All Rock Contracting Ltd",
+      "id": "all-rock-contracting-renovations",
+      "name": "All Rock Contracting",
       "category": "renovations-contractors",
       "zone": "Baseline/Wye Corridor",
       "address": "130, 2833 Broadmoor Blvd",
@@ -1073,8 +1025,8 @@
       "claimed": false
     },
     {
-      "id": "alltype-furnace-air-inc-plumbing-hea",
-      "name": "Alltype Furnace & Air Inc",
+      "id": "alltype-furnace-air-plumbing-hea",
+      "name": "Alltype Furnace & Air",
       "category": "plumbing-heating-hvac",
       "zone": "Rural Strathcona County",
       "address": "22 Creekside Dr",
@@ -1153,8 +1105,8 @@
       "claimed": false
     },
     {
-      "id": "amkirk-landscape-construction-inc-landscaping",
-      "name": "Amkirk Landscape Construction Inc",
+      "id": "amkirk-landscape-construction-landscaping",
+      "name": "Amkirk Landscape Construction",
       "category": "landscaping-snow",
       "zone": "Rural Strathcona County",
       "address": "53034 RNG Rd 215",
@@ -1265,8 +1217,8 @@
       "claimed": false
     },
     {
-      "id": "apex-contracting-inc-landscaping",
-      "name": "Apex Contracting Inc.",
+      "id": "apex-contracting-landscaping",
+      "name": "Apex Contracting",
       "category": "landscaping-snow",
       "zone": "Baseline/Wye Corridor",
       "address": "182 Cree Rd",
@@ -1362,7 +1314,7 @@
     },
     {
       "id": "ardene-local-retail",
-      "name": "ARDENE",
+      "name": "Ardene",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -1377,8 +1329,8 @@
       "claimed": false
     },
     {
-      "id": "ardrossan-automotive-tire-centre-inc-auto-repair",
-      "name": "Ardrossan Automotive & Tire Centre Inc.",
+      "id": "ardrossan-automotive-tire-centre-auto-repair",
+      "name": "Ardrossan Automotive & Tire Centre",
       "category": "auto-repair-tires",
       "zone": "Rural Strathcona County",
       "address": "53123 RNG Rd 222",
@@ -1569,8 +1521,8 @@
       "claimed": false
     },
     {
-      "id": "armor-electric-ltd-electrical",
-      "name": "Armor Electric Ltd.",
+      "id": "armor-electric-electrical",
+      "name": "Armor Electric",
       "category": "electrical",
       "zone": "Rural Strathcona County",
       "address": "22372 TWP Rd 530",
@@ -1601,8 +1553,8 @@
       "claimed": false
     },
     {
-      "id": "artistry-blinds-ltd-local-retail",
-      "name": "Artistry Blinds Ltd",
+      "id": "artistry-blinds-local-retail",
+      "name": "Artistry Blinds",
       "category": "local-retail-boutiques",
       "zone": "Emerald Hills",
       "address": "110, 8005 Emerald Dr",
@@ -1617,8 +1569,8 @@
       "claimed": false
     },
     {
-      "id": "aspen-appliance-furniture-inc-local-retail",
-      "name": "Aspen Appliance & Furniture Inc.",
+      "id": "aspen-appliance-furniture-local-retail",
+      "name": "Aspen Appliance & Furniture",
       "category": "local-retail-boutiques",
       "zone": "Emerald Hills",
       "address": "100, 2121 Premier Way",
@@ -1665,8 +1617,8 @@
       "claimed": false
     },
     {
-      "id": "aspen-mechanical-ltd-plumbing-hea",
-      "name": "Aspen Mechanical Ltd",
+      "id": "aspen-mechanical-plumbing-hea",
+      "name": "Aspen Mechanical",
       "category": "plumbing-heating-hvac",
       "zone": "Baseline/Wye Corridor",
       "address": "481 Sioux Rd",
@@ -1825,8 +1777,8 @@
       "claimed": false
     },
     {
-      "id": "astro-wall-systems-inc-renovations",
-      "name": "Astro Wall Systems Inc",
+      "id": "astro-wall-systems-renovations",
+      "name": "Astro Wall Systems",
       "category": "renovations-contractors",
       "zone": "Baseline/Wye Corridor",
       "address": "489 Sioux Rd",
@@ -2257,8 +2209,8 @@
       "claimed": false
     },
     {
-      "id": "baseline-insurance-inc-accountants",
-      "name": "Baseline Insurance Inc.",
+      "id": "baseline-insurance-accountants",
+      "name": "Baseline Insurance",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "30, 171 Broadway Blvd",
@@ -2402,7 +2354,7 @@
     },
     {
       "id": "beauty-in-the-park-salons-barbe",
-      "name": "BEAUTY IN THE PARK",
+      "name": "Beauty in the Park",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -2417,8 +2369,8 @@
       "claimed": false
     },
     {
-      "id": "beauty-rewind-inc-salons-barbe",
-      "name": "Beauty Rewind Inc.",
+      "id": "beauty-rewind-salons-barbe",
+      "name": "Beauty Rewind",
       "category": "salons-barbers-spas",
       "zone": "Broadmoor",
       "address": "6, 140 Athabascan Ave",
@@ -2514,7 +2466,7 @@
     },
     {
       "id": "below-the-belt-local-retail",
-      "name": "BELOW THE BELT",
+      "name": "Below the Belt",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -2562,7 +2514,7 @@
     },
     {
       "id": "best-buy-local-retail",
-      "name": "BEST BUY",
+      "name": "Best Buy",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -2577,8 +2529,8 @@
       "claimed": false
     },
     {
-      "id": "better-than-home-pet-boarding-inc-vets-pet-gro",
-      "name": "Better than Home Pet Boarding Inc",
+      "id": "better-than-home-pet-boarding-vets-pet-gro",
+      "name": "Better than Home Pet Boarding",
       "category": "vets-pet-grooming",
       "zone": "Rural Strathcona County",
       "address": "52066 RNG Rd 213",
@@ -2802,7 +2754,7 @@
     },
     {
       "id": "boathouse-local-retail",
-      "name": "BOATHOUSE",
+      "name": "Boathouse",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -2978,7 +2930,7 @@
     },
     {
       "id": "bootleggers-local-retail",
-      "name": "BOOTLEGGERS",
+      "name": "Bootleggers",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -3009,8 +2961,8 @@
       "claimed": false
     },
     {
-      "id": "boreal-land-services-ltd-real-estate",
-      "name": "Boreal Land Services Ltd.",
+      "id": "boreal-land-services-real-estate",
+      "name": "Boreal Land Services",
       "category": "real-estate-mortgage",
       "zone": "Broadmoor",
       "address": "205, 37 Athabascan Ave",
@@ -3073,8 +3025,8 @@
       "claimed": false
     },
     {
-      "id": "bouma-orthotic-clinics-inc-dentists-ort",
-      "name": "Bouma Orthotic Clinics Inc.",
+      "id": "bouma-orthotic-clinics-dentists-ort",
+      "name": "Bouma Orthotic Clinics",
       "category": "dentists-orthodontists",
       "zone": "Baseline/Wye Corridor",
       "address": "141, 65 Chippewa Rd",
@@ -3282,7 +3234,7 @@
     },
     {
       "id": "bro-kin-yolk-restaurants",
-      "name": "BRO'KIN YOLK",
+      "name": "Bro'Kin Yolk",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -3618,7 +3570,7 @@
     },
     {
       "id": "burogo-by-medium-rare-restaurants",
-      "name": "BUROGO BY MEDIUM RARE",
+      "name": "Burogo by Medium Rare",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -3634,7 +3586,7 @@
     },
     {
       "id": "burrito-libre-restaurants",
-      "name": "BURRITO LIBRE",
+      "name": "Burrito Libre",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2024 Sherwood Dr",
@@ -3665,8 +3617,8 @@
       "claimed": false
     },
     {
-      "id": "butcher-block-smoke-house-ltd-farmers-mark",
-      "name": "Butcher Block & Smoke House Ltd",
+      "id": "butcher-block-smoke-house-farmers-mark",
+      "name": "Butcher Block & Smoke House",
       "category": "farmers-markets-farms",
       "zone": "Baseline/Wye Corridor",
       "address": "860, 3880 Sherwood Dr",
@@ -3681,8 +3633,8 @@
       "claimed": false
     },
     {
-      "id": "buzz-plumbing-services-inc-plumbing-hea",
-      "name": "Buzz Plumbing Services Inc.",
+      "id": "buzz-plumbing-services-plumbing-hea",
+      "name": "Buzz Plumbing Services",
       "category": "plumbing-heating-hvac",
       "zone": "Rural Strathcona County",
       "address": "52569 RNG Rd 215",
@@ -3825,22 +3777,6 @@
       "claimed": false
     },
     {
-      "id": "canada-power-holdings-cph-ltd-electrical",
-      "name": "Canada Power Holdings (CPH) Ltd",
-      "category": "electrical",
-      "zone": "Baseline/Wye Corridor",
-      "address": "411 Kaska Rd",
-      "phone": "780-467-2400",
-      "website": "http://www.canadapower.ca",
-      "hours": "",
-      "blurb": "Licensed electrical contractor serving Baseline/Wye Corridor.",
-      "lat": 53.53866,
-      "lon": -113.33168,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
       "id": "canadian-brew-house-restaurants",
       "name": "Canadian Brew House",
       "category": "restaurants",
@@ -3905,8 +3841,8 @@
       "claimed": false
     },
     {
-      "id": "cap-city-landscaping-inc-landscaping",
-      "name": "Cap-city Landscaping Inc.",
+      "id": "cap-city-landscaping-landscaping",
+      "name": "Cap-city Landscaping",
       "category": "landscaping-snow",
       "zone": "Emerald Hills",
       "address": "40a, 120 Portage Close",
@@ -3922,7 +3858,7 @@
     },
     {
       "id": "carat-jewellers-local-retail",
-      "name": "CARAT JEWELLERS",
+      "name": "Carat Jewellers",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -4001,8 +3937,8 @@
       "claimed": false
     },
     {
-      "id": "carson-pow-r-vac-edm-ltd-cleaning-jun",
-      "name": "Carson Pow-R-Vac Edm. Ltd.",
+      "id": "carson-pow-r-vac-edm-cleaning-jun",
+      "name": "Carson Pow-R-Vac Edm.",
       "category": "cleaning-junk-removal",
       "zone": "Rural Strathcona County",
       "address": "22568 TWP Rd 520",
@@ -4129,8 +4065,8 @@
       "claimed": false
     },
     {
-      "id": "cdc-inc-real-estate",
-      "name": "CDC Inc.",
+      "id": "cdc-real-estate",
+      "name": "CDC",
       "category": "real-estate-mortgage",
       "zone": "Baseline/Wye Corridor",
       "address": "217, 65 Chippewa Rd",
@@ -4193,8 +4129,8 @@
       "claimed": false
     },
     {
-      "id": "centum-elite-mortgage-corp-real-estate",
-      "name": "CENTUM Elite Mortgage Corp.",
+      "id": "centum-elite-mortgage-real-estate",
+      "name": "CENTUM Elite Mortgage",
       "category": "real-estate-mortgage",
       "zone": "Broadmoor",
       "address": "37 Athabascan Ave",
@@ -4209,8 +4145,8 @@
       "claimed": false
     },
     {
-      "id": "century-automatic-sprinklers-ltd-plumbing-hea",
-      "name": "Century Automatic Sprinklers Ltd.",
+      "id": "century-automatic-sprinklers-plumbing-hea",
+      "name": "Century Automatic Sprinklers",
       "category": "plumbing-heating-hvac",
       "zone": "Baseline/Wye Corridor",
       "address": "100, 363 Sioux Rd",
@@ -4257,8 +4193,8 @@
       "claimed": false
     },
     {
-      "id": "champion-tattoo-inc-salons-barbe",
-      "name": "Champion Tattoo Inc",
+      "id": "champion-tattoo-salons-barbe",
+      "name": "Champion Tattoo",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "147 Seneca Rd",
@@ -4273,8 +4209,8 @@
       "claimed": false
     },
     {
-      "id": "charlies-place-ltd-farmers-mark",
-      "name": "Charlies Place Ltd.",
+      "id": "charlies-place-farmers-mark",
+      "name": "Charlies Place",
       "category": "farmers-markets-farms",
       "zone": "Sherwood Heights",
       "address": "977 Fir St",
@@ -4338,7 +4274,7 @@
     },
     {
       "id": "chatters-salon-day-spa-salons-barbe",
-      "name": "CHATTERS SALON & DAY SPA",
+      "name": "Chatters Salon & Day Spa",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -4370,7 +4306,7 @@
     },
     {
       "id": "chef-house-restaurants",
-      "name": "CHEF HOUSE",
+      "name": "Chef House",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -4401,8 +4337,8 @@
       "claimed": false
     },
     {
-      "id": "cheng-dr-jim-i-professional-corporation-optometrists",
-      "name": "Cheng, Dr Jim I Professional Corporation",
+      "id": "cheng-dr-jim-i-professional-optometrists",
+      "name": "Cheng, Dr Jim I Professional",
       "category": "optometrists-clinics",
       "zone": "Baseline/Wye Corridor",
       "address": "2016 Sherwood Dr",
@@ -4433,8 +4369,8 @@
       "claimed": false
     },
     {
-      "id": "chermik-communications-ltd-electrical",
-      "name": "Chermik Communications Ltd.",
+      "id": "chermik-communications-electrical",
+      "name": "Chermik Communications",
       "category": "electrical",
       "zone": "Baseline/Wye Corridor",
       "address": "137, 65 Chippewa Rd",
@@ -4593,8 +4529,8 @@
       "claimed": false
     },
     {
-      "id": "chung-construction-consulting-inc-renovations",
-      "name": "Chung Construction & Consulting Inc.",
+      "id": "chung-construction-consulting-renovations",
+      "name": "Chung Construction & Consulting",
       "category": "renovations-contractors",
       "zone": "Rural Strathcona County",
       "address": "22223 HWY 16",
@@ -4705,8 +4641,8 @@
       "claimed": false
     },
     {
-      "id": "cleaning-by-jack-inc-cleaning-jun",
-      "name": "Cleaning By Jack Inc.",
+      "id": "cleaning-by-jack-cleaning-jun",
+      "name": "Cleaning By Jack",
       "category": "cleaning-junk-removal",
       "zone": "Rural Strathcona County",
       "address": "52425 RNG Rd 220",
@@ -4929,8 +4865,8 @@
       "claimed": false
     },
     {
-      "id": "compcall-ltd-accountants",
-      "name": "Compcall Ltd.",
+      "id": "compcall-accountants",
+      "name": "Compcall",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "2016 Sherwood Dr",
@@ -4993,8 +4929,8 @@
       "claimed": false
     },
     {
-      "id": "cool-ridge-refrigeration-inc-plumbing-hea",
-      "name": "Cool Ridge Refrigeration Inc.",
+      "id": "cool-ridge-refrigeration-plumbing-hea",
+      "name": "Cool Ridge Refrigeration",
       "category": "plumbing-heating-hvac",
       "zone": "Baseline/Wye Corridor",
       "address": "298 Cree Rd",
@@ -5085,22 +5021,6 @@
       "lat": 53.54423,
       "lon": -113.31242,
       "source": "Strathcona County Open Data + OSM",
-      "featured": false,
-      "claimed": false
-    },
-    {
-      "id": "cortex-management-inc-landscaping",
-      "name": "Cortex Management Inc.",
-      "category": "landscaping-snow",
-      "zone": "Rural Strathcona County",
-      "address": "10 Creekside Close",
-      "phone": "780-718-1458",
-      "website": "http://www.cortexvegetation.com",
-      "hours": "",
-      "blurb": "Landscaping, yard care, and snow removal serving Rural Strathcona County.",
-      "lat": 53.55781,
-      "lon": -113.14248,
-      "source": "Strathcona County Open Data",
       "featured": false,
       "claimed": false
     },
@@ -5265,8 +5185,8 @@
       "claimed": false
     },
     {
-      "id": "crackmasters-sherwood-park-ltd-auto-repair",
-      "name": "Crackmasters Sherwood Park Ltd.",
+      "id": "crackmasters-sherwood-park-auto-repair",
+      "name": "Crackmasters Sherwood Park",
       "category": "auto-repair-tires",
       "zone": "Baseline/Wye Corridor",
       "address": "260, 120 Pembina Rd",
@@ -5426,7 +5346,7 @@
     },
     {
       "id": "culture-craze-local-retail",
-      "name": "CULTURE CRAZE",
+      "name": "Culture Craze",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -5554,7 +5474,7 @@
     },
     {
       "id": "da-pop-up-shop-local-retail",
-      "name": "DA POP UP SHOP",
+      "name": "Da Pop Up Shop",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -5601,8 +5521,8 @@
       "claimed": false
     },
     {
-      "id": "daisy-before-and-out-of-school-care-ltd-kids-activit",
-      "name": "Daisy Before and Out of School Care Ltd.",
+      "id": "daisy-before-and-out-of-school-care-kids-activit",
+      "name": "Daisy Before and Out of School Care",
       "category": "kids-activities-camps",
       "zone": "Lakeland Ridge",
       "address": "151 Crimson Dr",
@@ -5617,8 +5537,8 @@
       "claimed": false
     },
     {
-      "id": "dan-s-automotive-ltd-auto-repair",
-      "name": "Dan'S Automotive Ltd",
+      "id": "dan-s-automotive-auto-repair",
+      "name": "Dan'S Automotive",
       "category": "auto-repair-tires",
       "zone": "Sherwood Heights",
       "address": "109, 977 Fir St",
@@ -5650,7 +5570,7 @@
     },
     {
       "id": "davis-and-associates-accountants",
-      "name": "DAVIS AND ASSOCIATES",
+      "name": "Davis and Associates",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "26 Strathmoor Dr",
@@ -5665,8 +5585,8 @@
       "claimed": false
     },
     {
-      "id": "delaney-veterinary-services-ltd-vets-pet-gro",
-      "name": "Delaney Veterinary Services Ltd.",
+      "id": "delaney-veterinary-services-vets-pet-gro",
+      "name": "Delaney Veterinary Services",
       "category": "vets-pet-grooming",
       "zone": "Rural Strathcona County",
       "address": "52218 RNG Rd 223",
@@ -5777,8 +5697,8 @@
       "claimed": false
     },
     {
-      "id": "dermalux-medical-aesthetics-inc-salons-barbe",
-      "name": "Dermalux Medical Aesthetics Inc.",
+      "id": "dermalux-medical-aesthetics-salons-barbe",
+      "name": "Dermalux Medical Aesthetics",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "Baseline/Wye Corridor, Sherwood Park, AB",
@@ -5794,7 +5714,7 @@
     },
     {
       "id": "designer-shoe-warehouse-local-retail",
-      "name": "DESIGNER SHOE WAREHOUSE",
+      "name": "Designer Shoe Warehouse",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -5809,8 +5729,8 @@
       "claimed": false
     },
     {
-      "id": "designnorth-landscape-architecture-inc-landscaping",
-      "name": "DesignNorth Landscape Architecture Inc.",
+      "id": "designnorth-landscape-architecture-landscaping",
+      "name": "DesignNorth Landscape Architecture",
       "category": "landscaping-snow",
       "zone": "Baseline/Wye Corridor",
       "address": "150 Chippewa Rd",
@@ -5858,7 +5778,7 @@
     },
     {
       "id": "diamanti-jewellers-local-retail",
-      "name": "DIAMANTI JEWELLERS",
+      "name": "Diamanti Jewellers",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -5921,8 +5841,8 @@
       "claimed": false
     },
     {
-      "id": "dispensaries-ltd-optometrists",
-      "name": "Dispensaries Ltd.",
+      "id": "dispensaries-optometrists",
+      "name": "Dispensaries",
       "category": "optometrists-clinics",
       "zone": "Sherwood Heights",
       "address": "100, 937 Fir St",
@@ -6097,8 +6017,8 @@
       "claimed": false
     },
     {
-      "id": "drm-heavy-duty-towing-inc-auto-repair",
-      "name": "DRM Heavy Duty Towing Inc.",
+      "id": "drm-heavy-duty-towing-auto-repair",
+      "name": "DRM Heavy Duty Towing",
       "category": "auto-repair-tires",
       "zone": "Emerald Hills",
       "address": "323 116 Avenue NW",
@@ -6273,8 +6193,8 @@
       "claimed": false
     },
     {
-      "id": "eclipse-hair-ltd-salons-barbe",
-      "name": "Eclipse Hair Ltd.",
+      "id": "eclipse-hair-salons-barbe",
+      "name": "Eclipse Hair",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "2016 Sherwood Dr",
@@ -6289,8 +6209,8 @@
       "claimed": false
     },
     {
-      "id": "edge-plumbing-and-gasfitting-ltd-plumbing-hea",
-      "name": "Edge Plumbing and Gasfitting Ltd.",
+      "id": "edge-plumbing-and-gasfitting-plumbing-hea",
+      "name": "Edge Plumbing and Gasfitting",
       "category": "plumbing-heating-hvac",
       "zone": "Emerald Hills",
       "address": "140, 280 Portage Close",
@@ -6305,24 +6225,8 @@
       "claimed": false
     },
     {
-      "id": "edmonton-wholesale-electric-electrical",
-      "name": "Edmonton Wholesale Electric",
-      "category": "electrical",
-      "zone": "Baseline/Wye Corridor",
-      "address": "100, 2833 Broadmoor Blvd",
-      "phone": "780-417-9770",
-      "website": "http://www.ewel.ca",
-      "hours": "",
-      "blurb": "Licensed electrical contractor serving Baseline/Wye Corridor.",
-      "lat": 53.56411,
-      "lon": -113.31835,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
       "id": "edo-japan-restaurants",
-      "name": "EDO JAPAN",
+      "name": "Edo Japan",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -6385,8 +6289,8 @@
       "claimed": false
     },
     {
-      "id": "el-toro-electric-branders-manufacturing-inc-electrical",
-      "name": "El-Toro Electric Branders Manufacturing Inc",
+      "id": "el-toro-electric-branders-manufacturing-electrical",
+      "name": "El-Toro Electric Branders Manufacturing",
       "category": "electrical",
       "zone": "Rural Strathcona County",
       "address": "21057 TWP Rd 513a",
@@ -6433,8 +6337,8 @@
       "claimed": false
     },
     {
-      "id": "elk-island-retreat-ltd-golf-outdoor",
-      "name": "Elk Island Retreat Ltd.",
+      "id": "elk-island-retreat-golf-outdoor",
+      "name": "Elk Island Retreat",
       "category": "golf-outdoor-rec",
       "zone": "Rural Strathcona County",
       "address": "54371 RNG Rd 205",
@@ -6450,7 +6354,7 @@
     },
     {
       "id": "ella-coco-local-retail",
-      "name": "ELLA COCO",
+      "name": "Ella Coco",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -6657,8 +6561,8 @@
       "claimed": false
     },
     {
-      "id": "enc-testing-inc-landscaping",
-      "name": "ENC Testing Inc.",
+      "id": "enc-testing-landscaping",
+      "name": "ENC Testing",
       "category": "landscaping-snow",
       "zone": "Baseline/Wye Corridor",
       "address": "270, 120 Pembina Rd",
@@ -6673,8 +6577,8 @@
       "claimed": false
     },
     {
-      "id": "epic-construction-ltd-cleaning-jun",
-      "name": "Epic Construction Ltd.",
+      "id": "epic-construction-cleaning-jun",
+      "name": "Epic Construction",
       "category": "cleaning-junk-removal",
       "zone": "Rural Strathcona County",
       "address": "23112 TWP Rd 520",
@@ -6705,8 +6609,8 @@
       "claimed": false
     },
     {
-      "id": "esthetics-plus-2008-ltd-salons-barbe",
-      "name": "Esthetics Plus 2008 Ltd",
+      "id": "esthetics-plus-salons-barbe",
+      "name": "Esthetics Plus",
       "category": "salons-barbers-spas",
       "zone": "Emerald Hills",
       "address": "180, 2301 Premier Way",
@@ -6769,8 +6673,8 @@
       "claimed": false
     },
     {
-      "id": "evergreen-horticulture-services-ltd-landscaping",
-      "name": "Evergreen Horticulture Services Ltd",
+      "id": "evergreen-horticulture-services-landscaping",
+      "name": "Evergreen Horticulture Services",
       "category": "landscaping-snow",
       "zone": "Baseline/Wye Corridor",
       "address": "416 Kaska Rd",
@@ -7058,7 +6962,7 @@
     },
     {
       "id": "famous-wok-restaurants",
-      "name": "FAMOUS WOK",
+      "name": "Famous Wok",
       "category": "restaurants",
       "zone": "Mills Haven",
       "address": "201, 101 Granada Blvd",
@@ -7105,8 +7009,8 @@
       "claimed": false
     },
     {
-      "id": "fence-masters-inc-renovations",
-      "name": "Fence Masters Inc",
+      "id": "fence-masters-renovations",
+      "name": "Fence Masters",
       "category": "renovations-contractors",
       "zone": "Rural Strathcona County",
       "address": "52504 RNG Rd 225",
@@ -7233,8 +7137,8 @@
       "claimed": false
     },
     {
-      "id": "first-canadian-insurance-corporation-accountants",
-      "name": "First Canadian Insurance Corporation",
+      "id": "first-canadian-insurance-accountants",
+      "name": "First Canadian Insurance",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "200, 320 Sioux Rd",
@@ -7409,8 +7313,8 @@
       "claimed": false
     },
     {
-      "id": "florida-proulx-professional-corporation-accountants",
-      "name": "Florida Proulx Professional Corporation",
+      "id": "florida-proulx-professional-accountants",
+      "name": "Florida Proulx Professional",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "14, 41 Broadway Blvd",
@@ -7425,8 +7329,8 @@
       "claimed": false
     },
     {
-      "id": "flowers-in-the-park-ltd-local-retail",
-      "name": "Flowers In The Park Ltd.",
+      "id": "flowers-in-the-park-local-retail",
+      "name": "Flowers In The Park",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "108, 134 Pembina Rd",
@@ -7537,6 +7441,22 @@
       "claimed": false
     },
     {
+      "id": "frederick-company-accountants",
+      "name": "Frederick & Company",
+      "category": "accountants-insurance",
+      "zone": "Baseline/Wye Corridor",
+      "address": "63, 201 Kaska Rd",
+      "phone": "587-269-3009",
+      "website": "https://fcdebtfree.ca/",
+      "hours": "",
+      "blurb": "Accounting, bookkeeping, or insurance office in Baseline/Wye Corridor.",
+      "lat": 53.5382,
+      "lon": -113.32656,
+      "source": "Strathcona County Open Data",
+      "featured": false,
+      "claimed": false
+    },
+    {
       "id": "frederick-company-llp-accountants",
       "name": "Frederick & Company LLP",
       "category": "accountants-insurance",
@@ -7548,22 +7468,6 @@
       "blurb": "Accounting, bookkeeping, or insurance office in Sherwood Heights.",
       "lat": 53.51252,
       "lon": -113.33189,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
-      "id": "frederick-company-ltd-accountants",
-      "name": "Frederick & Company Ltd",
-      "category": "accountants-insurance",
-      "zone": "Baseline/Wye Corridor",
-      "address": "63, 201 Kaska Rd",
-      "phone": "587-269-3009",
-      "website": "https://fcdebtfree.ca/",
-      "hours": "",
-      "blurb": "Accounting, bookkeeping, or insurance office in Baseline/Wye Corridor.",
-      "lat": 53.5382,
-      "lon": -113.32656,
       "source": "Strathcona County Open Data",
       "featured": false,
       "claimed": false
@@ -7905,8 +7809,8 @@
       "claimed": false
     },
     {
-      "id": "glassmasters-autoglass-ltd-auto-repair",
-      "name": "GlassMasters Autoglass Ltd.",
+      "id": "glassmasters-autoglass-auto-repair",
+      "name": "GlassMasters Autoglass",
       "category": "auto-repair-tires",
       "zone": "Baseline/Wye Corridor",
       "address": "2833 Broadmoor Blvd",
@@ -7953,8 +7857,8 @@
       "claimed": false
     },
     {
-      "id": "glen-allan-out-of-school-care-ltd-kids-activit",
-      "name": "Glen Allan Out of School Care Ltd",
+      "id": "glen-allan-out-of-school-care-kids-activit",
+      "name": "Glen Allan Out of School Care",
       "category": "kids-activities-camps",
       "zone": "Glen Allan",
       "address": "106 Georgian Way",
@@ -8049,8 +7953,8 @@
       "claimed": false
     },
     {
-      "id": "goldbar-contractors-inc-plumbing-hea",
-      "name": "Goldbar Contractors Inc.",
+      "id": "goldbar-contractors-plumbing-hea",
+      "name": "Goldbar Contractors",
       "category": "plumbing-heating-hvac",
       "zone": "Rural Strathcona County",
       "address": "100, 1415 90 Ave",
@@ -8177,8 +8081,8 @@
       "claimed": false
     },
     {
-      "id": "goodchild-realty-services-ltd-real-estate",
-      "name": "Goodchild Realty Services Ltd",
+      "id": "goodchild-realty-services-real-estate",
+      "name": "Goodchild Realty Services",
       "category": "real-estate-mortgage",
       "zone": "Mills Haven",
       "address": "104, 85 Cranford Way",
@@ -8194,7 +8098,7 @@
     },
     {
       "id": "goodlife-fitness-gyms-youth-s",
-      "name": "GOODLIFE FITNESS",
+      "name": "Goodlife Fitness",
       "category": "gyms-youth-sports",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -8205,22 +8109,6 @@
       "lat": 53.53023,
       "lon": -113.29259,
       "source": "Strathcona County Open Data + OSM",
-      "featured": false,
-      "claimed": false
-    },
-    {
-      "id": "gradex-consulting-landscaping",
-      "name": "Gradex Consulting",
-      "category": "landscaping-snow",
-      "zone": "Baseline/Wye Corridor",
-      "address": "130, 2833 Broadmoor Blvd",
-      "phone": "780-449-7000",
-      "website": "http://www.gradexconsultingltd.ca",
-      "hours": "",
-      "blurb": "Landscaping, yard care, and snow removal serving Baseline/Wye Corridor.",
-      "lat": 53.56409,
-      "lon": -113.31885,
-      "source": "Strathcona County Open Data",
       "featured": false,
       "claimed": false
     },
@@ -8337,8 +8225,8 @@
       "claimed": false
     },
     {
-      "id": "greatlife-psychology-centre-inc-optometrists",
-      "name": "Greatlife Psychology Centre Inc.",
+      "id": "greatlife-psychology-centre-optometrists",
+      "name": "Greatlife Psychology Centre",
       "category": "optometrists-clinics",
       "zone": "Baseline/Wye Corridor",
       "address": "206, 80 Chippewa Rd",
@@ -8385,8 +8273,8 @@
       "claimed": false
     },
     {
-      "id": "greenskeepers-inc-landscaping",
-      "name": "Greenskeepers Inc",
+      "id": "greenskeepers-landscaping",
+      "name": "Greenskeepers",
       "category": "landscaping-snow",
       "zone": "Rural Strathcona County",
       "address": "53173 RNG Rd 225",
@@ -8449,24 +8337,8 @@
       "claimed": false
     },
     {
-      "id": "gro-welding-contracting-renovations",
-      "name": "Gro Welding Contracting",
-      "category": "renovations-contractors",
-      "zone": "Rural Strathcona County",
-      "address": "7 Second Ave",
-      "phone": "",
-      "website": "",
-      "hours": "",
-      "blurb": "Residential renovation and contracting services in Rural Strathcona County.",
-      "lat": 53.54892,
-      "lon": -113.13721,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
-      "id": "gsd-management-accounting-ltd-accountants",
-      "name": "GSD Management & Accounting Ltd",
+      "id": "gsd-management-accounting-accountants",
+      "name": "GSD Management & Accounting",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "1606 Sherwood Dr",
@@ -8529,8 +8401,8 @@
       "claimed": false
     },
     {
-      "id": "half-moon-lake-resort-ltd-golf-outdoor",
-      "name": "Half Moon Lake Resort Ltd.",
+      "id": "half-moon-lake-resort-golf-outdoor",
+      "name": "Half Moon Lake Resort",
       "category": "golf-outdoor-rec",
       "zone": "Rural Strathcona County",
       "address": "21524 TWP Rd 520",
@@ -8545,8 +8417,8 @@
       "claimed": false
     },
     {
-      "id": "haliburton-electrical-ltd-electrical",
-      "name": "Haliburton Electrical Ltd",
+      "id": "haliburton-electrical-electrical",
+      "name": "Haliburton Electrical",
       "category": "electrical",
       "zone": "Baseline/Wye Corridor",
       "address": "Baseline/Wye Corridor, Sherwood Park, AB",
@@ -8753,22 +8625,6 @@
       "claimed": false
     },
     {
-      "id": "hazem-management-accountants",
-      "name": "Hazem Management",
-      "category": "accountants-insurance",
-      "zone": "Baseline/Wye Corridor",
-      "address": "3a, 153 Pembina Rd",
-      "phone": "780-239-2446",
-      "website": "https://hazenmanagement.ca/",
-      "hours": "",
-      "blurb": "Accounting, bookkeeping, or insurance office in Baseline/Wye Corridor.",
-      "lat": 53.56604,
-      "lon": -113.31387,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
       "id": "hb-projects-inc-concrete-and-coatings-concrete-dri",
       "name": "HB Projects Inc. Concrete and Coatings",
       "category": "concrete-driveways",
@@ -8881,8 +8737,8 @@
       "claimed": false
     },
     {
-      "id": "hemmingway-medical-spa-inc-salons-barbe",
-      "name": "Hemmingway Medical Spa Inc.",
+      "id": "hemmingway-medical-spa-salons-barbe",
+      "name": "Hemmingway Medical Spa",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "128, 160 Broadway Blvd",
@@ -8977,8 +8833,8 @@
       "claimed": false
     },
     {
-      "id": "hill-realty-inc-real-estate",
-      "name": "Hill Realty Inc.",
+      "id": "hill-realty-real-estate",
+      "name": "Hill Realty",
       "category": "real-estate-mortgage",
       "zone": "Baseline/Wye Corridor",
       "address": "144, 363 Sioux Rd",
@@ -8994,7 +8850,7 @@
     },
     {
       "id": "hillberg-berk-local-retail",
-      "name": "HILLBERG & BERK",
+      "name": "Hillberg & Berk",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -9073,8 +8929,8 @@
       "claimed": false
     },
     {
-      "id": "holyrood-construction-ltd-renovations",
-      "name": "Holyrood Construction Ltd.",
+      "id": "holyrood-construction-renovations",
+      "name": "Holyrood Construction",
       "category": "renovations-contractors",
       "zone": "Rural Strathcona County",
       "address": "51341 RNG Rd 232",
@@ -9185,8 +9041,8 @@
       "claimed": false
     },
     {
-      "id": "honeywell-ltd-plumbing-hea",
-      "name": "Honeywell Ltd.",
+      "id": "honeywell-plumbing-hea",
+      "name": "Honeywell",
       "category": "plumbing-heating-hvac",
       "zone": "Emerald Hills",
       "address": "140, 2181 Premier Way",
@@ -9201,8 +9057,8 @@
       "claimed": false
     },
     {
-      "id": "hough-green-management-ltd-real-estate",
-      "name": "Hough Green Management Ltd",
+      "id": "hough-green-management-real-estate",
+      "name": "Hough Green Management",
       "category": "real-estate-mortgage",
       "zone": "Baseline/Wye Corridor",
       "address": "90, 130 Broadway Blvd",
@@ -9490,7 +9346,7 @@
     },
     {
       "id": "indigo-local-retail",
-      "name": "INDIGO",
+      "name": "Indigo",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -9505,8 +9361,8 @@
       "claimed": false
     },
     {
-      "id": "inkpen-engineering-ltd-accountants",
-      "name": "Inkpen Engineering LTD",
+      "id": "inkpen-engineering-accountants",
+      "name": "Inkpen Engineering",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "258, 150 Chippewa Rd",
@@ -9585,8 +9441,8 @@
       "claimed": false
     },
     {
-      "id": "insight-psychological-inc-physio-chiro",
-      "name": "Insight Psychological Inc.",
+      "id": "insight-psychological-physio-chiro",
+      "name": "Insight Psychological",
       "category": "physio-chiro-massage",
       "zone": "Baseline/Wye Corridor",
       "address": "34, 171 Broadway Blvd",
@@ -9617,8 +9473,8 @@
       "claimed": false
     },
     {
-      "id": "insurance-discounts-ltd-accountants",
-      "name": "Insurance Discounts Ltd",
+      "id": "insurance-discounts-accountants",
+      "name": "Insurance Discounts",
       "category": "accountants-insurance",
       "zone": "Sherwood Heights",
       "address": "204, 937 Fir St",
@@ -9649,8 +9505,8 @@
       "claimed": false
     },
     {
-      "id": "integrated-home-systems-inc-electrical",
-      "name": "Integrated Home Systems Inc.",
+      "id": "integrated-home-systems-electrical",
+      "name": "Integrated Home Systems",
       "category": "electrical",
       "zone": "Baseline/Wye Corridor",
       "address": "110, 120 Pembina Rd",
@@ -9697,8 +9553,8 @@
       "claimed": false
     },
     {
-      "id": "interspace-construction-limited-renovations",
-      "name": "Interspace Construction Limited",
+      "id": "interspace-construction-renovations",
+      "name": "Interspace Construction",
       "category": "renovations-contractors",
       "zone": "Emerald Hills",
       "address": "210, 280 Portage Close",
@@ -9793,8 +9649,8 @@
       "claimed": false
     },
     {
-      "id": "james-r-adams-professional-corp-optometrists",
-      "name": "James R. Adams Professional Corp.",
+      "id": "james-r-adams-professional-optometrists",
+      "name": "James R. Adams Professional",
       "category": "optometrists-clinics",
       "zone": "Baseline/Wye Corridor",
       "address": "215, 80 Chippewa Rd",
@@ -10113,8 +9969,8 @@
       "claimed": false
     },
     {
-      "id": "kahuna-contracting-inc-renovations",
-      "name": "Kahuna Contracting Inc.",
+      "id": "kahuna-contracting-renovations",
+      "name": "Kahuna Contracting",
       "category": "renovations-contractors",
       "zone": "Rural Strathcona County",
       "address": "77 51551 RNG Rd 212a",
@@ -10177,8 +10033,8 @@
       "claimed": false
     },
     {
-      "id": "kas-corporation-ltd-auto-repair",
-      "name": "KAS Corporation Ltd.",
+      "id": "kas-corporation-auto-repair",
+      "name": "KAS Corporation",
       "category": "auto-repair-tires",
       "zone": "Rural Strathcona County",
       "address": "54458 RNG Rd 204",
@@ -10209,8 +10065,8 @@
       "claimed": false
     },
     {
-      "id": "kawtikh-retreat-ltd-golf-outdoor",
-      "name": "Kawtikh Retreat Ltd.",
+      "id": "kawtikh-retreat-golf-outdoor",
+      "name": "Kawtikh Retreat",
       "category": "golf-outdoor-rec",
       "zone": "Rural Strathcona County",
       "address": "51380a RNG Rd 205",
@@ -10273,8 +10129,8 @@
       "claimed": false
     },
     {
-      "id": "kentucky-blue-grass-ltd-landscaping",
-      "name": "Kentucky Blue Grass Ltd.",
+      "id": "kentucky-blue-grass-landscaping",
+      "name": "Kentucky Blue Grass",
       "category": "landscaping-snow",
       "zone": "Rural Strathcona County",
       "address": "8450 13 St",
@@ -10306,7 +10162,7 @@
     },
     {
       "id": "keylime-activewear-local-retail",
-      "name": "KEYLIME ACTIVEWEAR",
+      "name": "Keylime Activewear",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "100, 2693 Broadmoor Blvd",
@@ -10434,7 +10290,7 @@
     },
     {
       "id": "kids-country-daycare-out-of-school-care-kids-activit",
-      "name": "KIDS COUNTRY DAYCARE & OUT-OF-SCHOOL CARE",
+      "name": "Kids Country Daycare & Out-of-School Care",
       "category": "kids-activities-camps",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -10481,8 +10337,8 @@
       "claimed": false
     },
     {
-      "id": "kidz-in-the-park-ltd-kids-activit",
-      "name": "Kidz in the Park Ltd.",
+      "id": "kidz-in-the-park-kids-activit",
+      "name": "Kidz in the Park",
       "category": "kids-activities-camps",
       "zone": "Baseline/Wye Corridor",
       "address": "2051 Sherwood Dr",
@@ -10498,7 +10354,7 @@
     },
     {
       "id": "killeen-vet-service-vets-pet-gro",
-      "name": "KILLEEN VET SERVICE",
+      "name": "Killeen Vet Service",
       "category": "vets-pet-grooming",
       "zone": "Rural Strathcona County",
       "address": "52215 RNG Rd 225",
@@ -10529,8 +10385,8 @@
       "claimed": false
     },
     {
-      "id": "kinetic-bms-inc-renovations",
-      "name": "Kinetic BMS Inc",
+      "id": "kinetic-bms-renovations",
+      "name": "Kinetic BMS",
       "category": "renovations-contractors",
       "zone": "Broadmoor",
       "address": "165 Athabascan Ave",
@@ -10642,7 +10498,7 @@
     },
     {
       "id": "kurves-brow-bar-salons-barbe",
-      "name": "KURVES BROW BAR",
+      "name": "Kurves Brow Bar",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -11073,8 +10929,8 @@
       "claimed": false
     },
     {
-      "id": "living-sounds-hearing-centre-ltd-physio-chiro",
-      "name": "Living Sounds Hearing Centre Ltd.",
+      "id": "living-sounds-hearing-centre-physio-chiro",
+      "name": "Living Sounds Hearing Centre",
       "category": "physio-chiro-massage",
       "zone": "Baseline/Wye Corridor",
       "address": "213, 501 Bethel Dr",
@@ -11105,8 +10961,8 @@
       "claimed": false
     },
     {
-      "id": "london-drugs-ltd-optometrists",
-      "name": "London Drugs Ltd",
+      "id": "london-drugs-optometrists",
+      "name": "London Drugs",
       "category": "optometrists-clinics",
       "zone": "Sherwood Heights",
       "address": "999 Fir St",
@@ -11137,8 +10993,8 @@
       "claimed": false
     },
     {
-      "id": "longjohns-corporation-auto-repair",
-      "name": "Longjohns' Corporation",
+      "id": "longjohns-auto-repair",
+      "name": "Longjohns'",
       "category": "auto-repair-tires",
       "zone": "Rural Strathcona County",
       "address": "3 Main St",
@@ -11234,7 +11090,7 @@
     },
     {
       "id": "luggage-unlimited-local-retail",
-      "name": "LUGGAGE UNLIMITED",
+      "name": "Luggage Unlimited",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -11249,8 +11105,8 @@
       "claimed": false
     },
     {
-      "id": "luigi-s-concrete-ltd-concrete-dri",
-      "name": "Luigi's Concrete Ltd",
+      "id": "luigi-s-concrete-concrete-dri",
+      "name": "Luigi's Concrete",
       "category": "concrete-driveways",
       "zone": "Lakeland Ridge",
       "address": "100, 4 Liberty Rd",
@@ -11265,8 +11121,8 @@
       "claimed": false
     },
     {
-      "id": "luna-integrated-health-inc-physio-chiro",
-      "name": "Luna Integrated Health Inc.",
+      "id": "luna-integrated-health-physio-chiro",
+      "name": "Luna Integrated Health",
       "category": "physio-chiro-massage",
       "zone": "Baseline/Wye Corridor",
       "address": "136, 2755 Broadmoor Blvd",
@@ -11297,8 +11153,8 @@
       "claimed": false
     },
     {
-      "id": "m-d-faux-decorating-ltd-renovations",
-      "name": "M.D. Faux Decorating Ltd",
+      "id": "m-d-faux-decorating-renovations",
+      "name": "M.D. Faux Decorating",
       "category": "renovations-contractors",
       "zone": "Rural Strathcona County",
       "address": "51139 RNG Rd 205",
@@ -11345,8 +11201,8 @@
       "claimed": false
     },
     {
-      "id": "magnum-mortgage-corp-real-estate",
-      "name": "Magnum Mortgage Corp",
+      "id": "magnum-mortgage-real-estate",
+      "name": "Magnum Mortgage",
       "category": "real-estate-mortgage",
       "zone": "Baseline/Wye Corridor",
       "address": "100, 450 Ordze Rd",
@@ -11649,8 +11505,8 @@
       "claimed": false
     },
     {
-      "id": "matheson-insurance-services-ltd-accountants",
-      "name": "Matheson Insurance Services Ltd.",
+      "id": "matheson-insurance-services-accountants",
+      "name": "Matheson Insurance Services",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "104, 52 Sioux Rd",
@@ -11697,8 +11553,8 @@
       "claimed": false
     },
     {
-      "id": "maverick-inspection-ltd-renovations",
-      "name": "Maverick Inspection Ltd.",
+      "id": "maverick-inspection-renovations",
+      "name": "Maverick Inspection",
       "category": "renovations-contractors",
       "zone": "Baseline/Wye Corridor",
       "address": "22, 161 Broadway Blvd",
@@ -11713,8 +11569,8 @@
       "claimed": false
     },
     {
-      "id": "max-electric-ltd-electrical",
-      "name": "Max Electric Ltd",
+      "id": "max-electric-electrical",
+      "name": "Max Electric",
       "category": "electrical",
       "zone": "Rural Strathcona County",
       "address": "52480 RNG Rd 215",
@@ -12049,8 +11905,8 @@
       "claimed": false
     },
     {
-      "id": "meyer-s-insurance-ltd-accountants",
-      "name": "Meyer's Insurance Ltd",
+      "id": "meyer-s-insurance-accountants",
+      "name": "Meyer's Insurance",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "130 Broadway Boulevard",
@@ -12114,7 +11970,7 @@
     },
     {
       "id": "michael-hill-local-retail",
-      "name": "MICHAEL HILL",
+      "name": "Michael Hill",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -12209,8 +12065,8 @@
       "claimed": false
     },
     {
-      "id": "millennium-insurance-corporation-accountants",
-      "name": "Millennium Insurance Corporation",
+      "id": "millennium-insurance-accountants",
+      "name": "Millennium Insurance",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "200, 2457 Broadmoor Blvd",
@@ -12273,8 +12129,8 @@
       "claimed": false
     },
     {
-      "id": "mills-haven-veterinary-clinic-ltd-vets-pet-gro",
-      "name": "Mills Haven Veterinary Clinic Ltd",
+      "id": "mills-haven-veterinary-clinic-vets-pet-gro",
+      "name": "Mills Haven Veterinary Clinic",
       "category": "vets-pet-grooming",
       "zone": "Baseline/Wye Corridor",
       "address": "240 Chippewa Rd",
@@ -12306,7 +12162,7 @@
     },
     {
       "id": "miniso-local-retail",
-      "name": "MINISO",
+      "name": "Miniso",
       "category": "local-retail-boutiques",
       "zone": "Mills Haven",
       "address": "Mills Haven, Sherwood Park, AB",
@@ -12449,8 +12305,8 @@
       "claimed": false
     },
     {
-      "id": "mm-electrical-ltd-electrical",
-      "name": "MM Electrical ltd.",
+      "id": "mm-electrical-electrical",
+      "name": "MM Electrical",
       "category": "electrical",
       "zone": "Baseline/Wye Corridor",
       "address": "120, 2693 Broadmoor Blvd",
@@ -12498,7 +12354,7 @@
     },
     {
       "id": "moeve-gyms-youth-s",
-      "name": "MOEVE",
+      "name": "Moeve",
       "category": "gyms-youth-sports",
       "zone": "Baseline/Wye Corridor",
       "address": "66, 975 Broadmoor Blvd",
@@ -12625,8 +12481,8 @@
       "claimed": false
     },
     {
-      "id": "mr-cakes-day-care-sherwood-park-ltd-kids-activit",
-      "name": "Mr. Cakes Day Care (Sherwood Park) Ltd",
+      "id": "mr-cakes-day-care-sherwood-park-kids-activit",
+      "name": "Mr. Cakes Day Care (Sherwood Park)",
       "category": "kids-activities-camps",
       "zone": "Broadmoor",
       "address": "2 Mission St",
@@ -12721,8 +12577,8 @@
       "claimed": false
     },
     {
-      "id": "muscle-elements-massage-therapy-inc-salons-barbe",
-      "name": "Muscle Elements Massage Therapy Inc.",
+      "id": "muscle-elements-massage-therapy-salons-barbe",
+      "name": "Muscle Elements Massage Therapy",
       "category": "salons-barbers-spas",
       "zone": "Broadmoor",
       "address": "Broadmoor, Sherwood Park, AB",
@@ -13010,7 +12866,7 @@
     },
     {
       "id": "new-york-fries-restaurants",
-      "name": "NEW YORK FRIES",
+      "name": "New York Fries",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -13025,8 +12881,8 @@
       "claimed": false
     },
     {
-      "id": "newhart-landscaping-and-construction-ltd-landscaping",
-      "name": "Newhart Landscaping and Construction Ltd.",
+      "id": "newhart-landscaping-and-construction-landscaping",
+      "name": "Newhart Landscaping and Construction",
       "category": "landscaping-snow",
       "zone": "Baseline/Wye Corridor",
       "address": "212, 160 Broadway Blvd",
@@ -13138,7 +12994,7 @@
     },
     {
       "id": "northern-reflections-local-retail",
-      "name": "NORTHERN REFLECTIONS",
+      "name": "Northern Reflections",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -13153,8 +13009,8 @@
       "claimed": false
     },
     {
-      "id": "northwest-refrigeration-air-conditioning-ltd-plumbing-hea",
-      "name": "Northwest Refrigeration & Air Conditioning Ltd.",
+      "id": "northwest-refrigeration-air-conditioning-plumbing-hea",
+      "name": "Northwest Refrigeration & Air Conditioning",
       "category": "plumbing-heating-hvac",
       "zone": "Baseline/Wye Corridor",
       "address": "363 Kaska Rd",
@@ -13569,8 +13425,8 @@
       "claimed": false
     },
     {
-      "id": "pacer-foundations-corporation-concrete-dri",
-      "name": "Pacer Foundations Corporation",
+      "id": "pacer-foundations-concrete-dri",
+      "name": "Pacer Foundations",
       "category": "concrete-driveways",
       "zone": "Baseline/Wye Corridor",
       "address": "240, 2755 Broadmoor Blvd",
@@ -13730,7 +13586,7 @@
     },
     {
       "id": "paris-jewellers-local-retail",
-      "name": "PARIS JEWELLERS",
+      "name": "Paris Jewellers",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -13889,8 +13745,8 @@
       "claimed": false
     },
     {
-      "id": "park-n-wash-ltd-auto-repair",
-      "name": "Park N Wash Ltd",
+      "id": "park-n-wash-auto-repair",
+      "name": "Park N Wash",
       "category": "auto-repair-tires",
       "zone": "Baseline/Wye Corridor",
       "address": "10, 751 Bethel Dr",
@@ -14178,7 +14034,7 @@
     },
     {
       "id": "peoples-jewellers-local-retail",
-      "name": "PEOPLES JEWELLERS",
+      "name": "Peoples Jewellers",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -14193,8 +14049,8 @@
       "claimed": false
     },
     {
-      "id": "personal-electric-ltd-electrical",
-      "name": "Personal Electric Ltd.",
+      "id": "personal-electric-electrical",
+      "name": "Personal Electric",
       "category": "electrical",
       "zone": "Rural Strathcona County",
       "address": "52363 RNG Rd 224",
@@ -14337,8 +14193,8 @@
       "claimed": false
     },
     {
-      "id": "pharmx-rexall-drug-stores-ltd-optometrists",
-      "name": "Pharmx Rexall Drug Stores Ltd.",
+      "id": "pharmx-rexall-drug-stores-optometrists",
+      "name": "Pharmx Rexall Drug Stores",
       "category": "optometrists-clinics",
       "zone": "Broadmoor",
       "address": "Broadmoor, Sherwood Park, AB",
@@ -14466,7 +14322,7 @@
     },
     {
       "id": "pizza-pasta-heaven-restaurants",
-      "name": "PIZZA & PASTA HEAVEN",
+      "name": "Pizza & Pasta Heaven",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -14738,7 +14594,7 @@
     },
     {
       "id": "prep-n-reno-renovations",
-      "name": "PREP-N-RENO",
+      "name": "Prep-N-Reno",
       "category": "renovations-contractors",
       "zone": "Heritage Hills",
       "address": "145 Regency Dr",
@@ -14833,8 +14689,8 @@
       "claimed": false
     },
     {
-      "id": "professional-dental-ceramics-ltd-physio-chiro",
-      "name": "Professional Dental Ceramics Ltd.",
+      "id": "professional-dental-ceramics-physio-chiro",
+      "name": "Professional Dental Ceramics",
       "category": "physio-chiro-massage",
       "zone": "Mills Haven",
       "address": "Mills Haven, Sherwood Park, AB",
@@ -14881,8 +14737,8 @@
       "claimed": false
     },
     {
-      "id": "property-masters-ltd-cleaning-jun",
-      "name": "Property Masters Ltd.",
+      "id": "property-masters-cleaning-jun",
+      "name": "Property Masters",
       "category": "cleaning-junk-removal",
       "zone": "Baseline/Wye Corridor",
       "address": "152 Sioux Rd",
@@ -14962,7 +14818,7 @@
     },
     {
       "id": "purdy-s-ice-cream-tr",
-      "name": "PURDY'S",
+      "name": "Purdy's",
       "category": "ice-cream-treats",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -15106,7 +14962,7 @@
     },
     {
       "id": "quarks-local-retail",
-      "name": "QUARKS",
+      "name": "Quarks",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -15154,7 +15010,7 @@
     },
     {
       "id": "quilts-local-retail",
-      "name": "QUILTS",
+      "name": "Quilts",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -15426,7 +15282,7 @@
     },
     {
       "id": "regis-salons-barbe",
-      "name": "REGIS",
+      "name": "Regis",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -15505,8 +15361,8 @@
       "claimed": false
     },
     {
-      "id": "ren-massage-and-wellness-inc-salons-barbe",
-      "name": "REN Massage and Wellness Inc.",
+      "id": "ren-massage-and-wellness-salons-barbe",
+      "name": "REN Massage and Wellness",
       "category": "salons-barbers-spas",
       "zone": "Broadmoor",
       "address": "47 Athabascan Ave",
@@ -15841,8 +15697,8 @@
       "claimed": false
     },
     {
-      "id": "rob-s-mobile-electric-ltd-auto-repair",
-      "name": "Rob's Mobile Electric Ltd.",
+      "id": "rob-s-mobile-electric-auto-repair",
+      "name": "Rob's Mobile Electric",
       "category": "auto-repair-tires",
       "zone": "Rural Strathcona County",
       "address": "52442 RNG Rd 210",
@@ -15905,8 +15761,8 @@
       "claimed": false
     },
     {
-      "id": "roger-cutting-professional-corporation-accountants",
-      "name": "Roger Cutting Professional Corporation",
+      "id": "roger-cutting-professional-accountants",
+      "name": "Roger Cutting Professional",
       "category": "accountants-insurance",
       "zone": "Broadmoor",
       "address": "Broadmoor, Sherwood Park, AB",
@@ -16097,8 +15953,8 @@
       "claimed": false
     },
     {
-      "id": "rs-gas-inc-plumbing-hea",
-      "name": "RS Gas Inc.",
+      "id": "rs-gas-plumbing-hea",
+      "name": "RS Gas",
       "category": "plumbing-heating-hvac",
       "zone": "Baseline/Wye Corridor",
       "address": "422 Kaska Rd",
@@ -16369,8 +16225,8 @@
       "claimed": false
     },
     {
-      "id": "salvi-homes-ltd-renovations",
-      "name": "Salvi Homes Ltd.",
+      "id": "salvi-homes-renovations",
+      "name": "Salvi Homes",
       "category": "renovations-contractors",
       "zone": "Baseline/Wye Corridor",
       "address": "98 Sioux Rd",
@@ -16481,8 +16337,8 @@
       "claimed": false
     },
     {
-      "id": "shamrock-painting-ltd-renovations",
-      "name": "Shamrock Painting Ltd.",
+      "id": "shamrock-painting-renovations",
+      "name": "Shamrock Painting",
       "category": "renovations-contractors",
       "zone": "Mills Haven",
       "address": "Mills Haven, Sherwood Park, AB",
@@ -16641,22 +16497,6 @@
       "claimed": false
     },
     {
-      "id": "sherwood-enterprises-landscaping",
-      "name": "Sherwood Enterprises",
-      "category": "landscaping-snow",
-      "zone": "Baseline/Wye Corridor",
-      "address": "190 Sioux Rd",
-      "phone": "",
-      "website": "",
-      "hours": "",
-      "blurb": "Landscaping, yard care, and snow removal serving Baseline/Wye Corridor.",
-      "lat": 53.53463,
-      "lon": -113.32727,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
       "id": "sherwood-flooring-renovations",
       "name": "Sherwood Flooring",
       "category": "renovations-contractors",
@@ -16737,8 +16577,8 @@
       "claimed": false
     },
     {
-      "id": "sherwood-guides-outfitters-inc-golf-outdoor",
-      "name": "Sherwood Guides & Outfitters Inc",
+      "id": "sherwood-guides-outfitters-golf-outdoor",
+      "name": "Sherwood Guides & Outfitters",
       "category": "golf-outdoor-rec",
       "zone": "Rural Strathcona County",
       "address": "52525 RNG Rd 215",
@@ -16801,8 +16641,8 @@
       "claimed": false
     },
     {
-      "id": "sherwood-park-auto-repair-ltd-auto-repair",
-      "name": "Sherwood Park Auto Repair Ltd",
+      "id": "sherwood-park-auto-repair-auto-repair",
+      "name": "Sherwood Park Auto Repair",
       "category": "auto-repair-tires",
       "zone": "Baseline/Wye Corridor",
       "address": "437 Sioux Rd",
@@ -17137,8 +16977,8 @@
       "claimed": false
     },
     {
-      "id": "sherwood-park-sports-physiotherapy-ltd-physio-chiro",
-      "name": "Sherwood Park Sports Physiotherapy Ltd.",
+      "id": "sherwood-park-sports-physiotherapy-physio-chiro",
+      "name": "Sherwood Park Sports Physiotherapy",
       "category": "physio-chiro-massage",
       "zone": "Emerald Hills",
       "address": "2000 Premier Way",
@@ -17201,8 +17041,8 @@
       "claimed": false
     },
     {
-      "id": "shignanski-construction-inc-renovations",
-      "name": "Shignanski Construction Inc.",
+      "id": "shignanski-construction-renovations",
+      "name": "Shignanski Construction",
       "category": "renovations-contractors",
       "zone": "Rural Strathcona County",
       "address": "135, 8710 15 St",
@@ -17409,8 +17249,8 @@
       "claimed": false
     },
     {
-      "id": "sleep-country-canada-inc-local-retail",
-      "name": "Sleep Country Canada Inc",
+      "id": "sleep-country-canada-local-retail",
+      "name": "Sleep Country Canada",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "40, 975 Broadmoor Blvd",
@@ -17634,7 +17474,7 @@
     },
     {
       "id": "soft-moc-local-retail",
-      "name": "SOFT MOC",
+      "name": "Soft Moc",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -17809,8 +17649,8 @@
       "claimed": false
     },
     {
-      "id": "specialized-benefits-inc-accountants",
-      "name": "Specialized Benefits Inc.",
+      "id": "specialized-benefits-accountants",
+      "name": "Specialized Benefits",
       "category": "accountants-insurance",
       "zone": "Baseline/Wye Corridor",
       "address": "15, 2016 Sherwood Dr",
@@ -17841,8 +17681,8 @@
       "claimed": false
     },
     {
-      "id": "spectrum-mechanical-ltd-plumbing-hea",
-      "name": "Spectrum Mechanical Ltd",
+      "id": "spectrum-mechanical-plumbing-hea",
+      "name": "Spectrum Mechanical",
       "category": "plumbing-heating-hvac",
       "zone": "Baseline/Wye Corridor",
       "address": "298 Kaska Road",
@@ -17938,7 +17778,7 @@
     },
     {
       "id": "sports-closet-golf-outdoor",
-      "name": "SPORTS CLOSET",
+      "name": "Sports Closet",
       "category": "golf-outdoor-rec",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -17953,8 +17793,8 @@
       "claimed": false
     },
     {
-      "id": "spronke-sons-construction-ltd-renovations",
-      "name": "Spronke & Sons Construction Ltd.",
+      "id": "spronke-sons-construction-renovations",
+      "name": "Spronke & Sons Construction",
       "category": "renovations-contractors",
       "zone": "Rural Strathcona County",
       "address": "22238 HWY 16",
@@ -18129,8 +17969,8 @@
       "claimed": false
     },
     {
-      "id": "steelhead-industries-inc-plumbing-hea",
-      "name": "Steelhead Industries Inc.",
+      "id": "steelhead-industries-plumbing-hea",
+      "name": "Steelhead Industries",
       "category": "plumbing-heating-hvac",
       "zone": "Rural Strathcona County",
       "address": "52527 RNG Rd 213",
@@ -18161,8 +18001,8 @@
       "claimed": false
     },
     {
-      "id": "stocks-berry-farms-ltd-farmers-mark",
-      "name": "Stocks Berry Farms Ltd.",
+      "id": "stocks-berry-farms-farmers-mark",
+      "name": "Stocks Berry Farms",
       "category": "farmers-markets-farms",
       "zone": "Rural Strathcona County",
       "address": "53360 HWY 21",
@@ -18322,7 +18162,7 @@
     },
     {
       "id": "studio-nails-salons-barbe",
-      "name": "STUDIO NAILS",
+      "name": "Studio Nails",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -18354,7 +18194,7 @@
     },
     {
       "id": "stuffy-riders-golf-outdoor",
-      "name": "STUFFY RIDERS",
+      "name": "Stuffy Riders",
       "category": "golf-outdoor-rec",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -18690,7 +18530,7 @@
     },
     {
       "id": "suzanne-s-local-retail",
-      "name": "SUZANNE'S",
+      "name": "Suzanne's",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -18865,8 +18705,8 @@
       "claimed": false
     },
     {
-      "id": "t-t-electric-company-ltd-electrical",
-      "name": "T & T Electric Company Ltd.",
+      "id": "t-t-electric-company-electrical",
+      "name": "T & T Electric Company",
       "category": "electrical",
       "zone": "Rural Strathcona County",
       "address": "52101 RNG Rd 223",
@@ -18930,7 +18770,7 @@
     },
     {
       "id": "taco-time-restaurants",
-      "name": "TACO TIME",
+      "name": "Taco Time",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -18977,8 +18817,8 @@
       "claimed": false
     },
     {
-      "id": "tailor-made-insurance-services-ltd-accountants",
-      "name": "Tailor Made Insurance Services Ltd.",
+      "id": "tailor-made-insurance-services-accountants",
+      "name": "Tailor Made Insurance Services",
       "category": "accountants-insurance",
       "zone": "Mills Haven",
       "address": "112, 85 Cranford Way",
@@ -19090,7 +18930,7 @@
     },
     {
       "id": "thai-express-restaurants",
-      "name": "THAI EXPRESS",
+      "name": "Thai Express",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -19234,7 +19074,7 @@
     },
     {
       "id": "the-big-squish-restaurants",
-      "name": "THE BIG SQUISH",
+      "name": "The Big Squish",
       "category": "restaurants",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -19842,7 +19682,7 @@
     },
     {
       "id": "the-seven-eighty-local-retail",
-      "name": "THE SEVEN EIGHTY",
+      "name": "The Seven Eighty",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -19889,8 +19729,8 @@
       "claimed": false
     },
     {
-      "id": "the-shop-your-vehicles-toy-store-inc-auto-repair",
-      "name": "The Shop - Your Vehicles Toy Store Inc.",
+      "id": "the-shop-your-vehicles-toy-store-auto-repair",
+      "name": "The Shop - Your Vehicles Toy Store",
       "category": "auto-repair-tires",
       "zone": "Baseline/Wye Corridor",
       "address": "18, 161 Broadway Blvd",
@@ -20113,8 +19953,8 @@
       "claimed": false
     },
     {
-      "id": "three-seasons-landscaping-ltd-landscaping",
-      "name": "Three Seasons Landscaping Ltd.",
+      "id": "three-seasons-landscaping-landscaping",
+      "name": "Three Seasons Landscaping",
       "category": "landscaping-snow",
       "zone": "Rural Strathcona County",
       "address": "53008 RNG Rd 222",
@@ -20145,8 +19985,8 @@
       "claimed": false
     },
     {
-      "id": "tickled-floral-inc-local-retail",
-      "name": "Tickled Floral Inc.",
+      "id": "tickled-floral-local-retail",
+      "name": "Tickled Floral",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "130 Broadway Boulevard",
@@ -20242,7 +20082,7 @@
     },
     {
       "id": "tip-top-tailors-local-retail",
-      "name": "TIP TOP TAILORS",
+      "name": "Tip Top Tailors",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -20417,8 +20257,8 @@
       "claimed": false
     },
     {
-      "id": "total-choice-automotive-ltd-auto-repair",
-      "name": "Total Choice Automotive Ltd",
+      "id": "total-choice-automotive-auto-repair",
+      "name": "Total Choice Automotive",
       "category": "auto-repair-tires",
       "zone": "Baseline/Wye Corridor",
       "address": "335 Kaska Rd",
@@ -20450,7 +20290,7 @@
     },
     {
       "id": "tradition-hairstyling-salons-barbe",
-      "name": "TRADITION HAIRSTYLING",
+      "name": "Tradition Hairstyling",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -20561,8 +20401,8 @@
       "claimed": false
     },
     {
-      "id": "tremm-construction-ltd-concrete-dri",
-      "name": "Tremm Construction Ltd.",
+      "id": "tremm-construction-concrete-dri",
+      "name": "Tremm Construction",
       "category": "concrete-driveways",
       "zone": "Rural Strathcona County",
       "address": "51454 RNG Rd 225",
@@ -20849,8 +20689,8 @@
       "claimed": false
     },
     {
-      "id": "upmen-barbers-ltd-salons-barbe",
-      "name": "Upmen Barbers Ltd",
+      "id": "upmen-barbers-salons-barbe",
+      "name": "Upmen Barbers",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "140, 661 Wye Rd",
@@ -20930,7 +20770,7 @@
     },
     {
       "id": "urban-planet-local-retail",
-      "name": "URBAN PLANET",
+      "name": "Urban Planet",
       "category": "local-retail-boutiques",
       "zone": "Baseline/Wye Corridor",
       "address": "2020 Sherwood Dr",
@@ -20961,8 +20801,8 @@
       "claimed": false
     },
     {
-      "id": "vadara-salon-spa-ltd-salons-barbe",
-      "name": "VADARA Salon Spa Ltd",
+      "id": "vadara-salon-spa-salons-barbe",
+      "name": "VADARA Salon Spa",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "117, 501 Bethel Dr",
@@ -21089,8 +20929,8 @@
       "claimed": false
     },
     {
-      "id": "vital-health-naturopathic-clinic-inc-physio-chiro",
-      "name": "Vital Health Naturopathic Clinic Inc.",
+      "id": "vital-health-naturopathic-clinic-physio-chiro",
+      "name": "Vital Health Naturopathic Clinic",
       "category": "physio-chiro-massage",
       "zone": "Baseline/Wye Corridor",
       "address": "136, 2755 Broadmoor Blvd",
@@ -21105,8 +20945,8 @@
       "claimed": false
     },
     {
-      "id": "vitality-massage-inc-salons-barbe",
-      "name": "Vitality Massage Inc.",
+      "id": "vitality-massage-salons-barbe",
+      "name": "Vitality Massage",
       "category": "salons-barbers-spas",
       "zone": "Baseline/Wye Corridor",
       "address": "172, 150 Chippewa Rd",
@@ -21329,8 +21169,8 @@
       "claimed": false
     },
     {
-      "id": "west-wind-veterinary-hospital-ltd-vets-pet-gro",
-      "name": "West Wind Veterinary Hospital Ltd",
+      "id": "west-wind-veterinary-hospital-vets-pet-gro",
+      "name": "West Wind Veterinary Hospital",
       "category": "vets-pet-grooming",
       "zone": "Rural Strathcona County",
       "address": "51136 RNG Rd 212",
@@ -21345,8 +21185,8 @@
       "claimed": false
     },
     {
-      "id": "westar-financial-inc-real-estate",
-      "name": "Westar Financial Inc.",
+      "id": "westar-financial-real-estate",
+      "name": "Westar Financial",
       "category": "real-estate-mortgage",
       "zone": "Baseline/Wye Corridor",
       "address": "220, 2899 Broadmoor Blvd",
@@ -21457,8 +21297,8 @@
       "claimed": false
     },
     {
-      "id": "windsor-electrical-services-ltd-electrical",
-      "name": "Windsor Electrical Services Ltd",
+      "id": "windsor-electrical-services-electrical",
+      "name": "Windsor Electrical Services",
       "category": "electrical",
       "zone": "Baseline/Wye Corridor",
       "address": "108, 160 Broadway Blvd",
@@ -21585,8 +21425,8 @@
       "claimed": false
     },
     {
-      "id": "wow-factor-desserts-ltd-coffee-baker",
-      "name": "Wow! Factor Desserts Ltd.",
+      "id": "wow-factor-desserts-coffee-baker",
+      "name": "Wow! Factor Desserts",
       "category": "coffee-bakeries",
       "zone": "Baseline/Wye Corridor",
       "address": "152 Cree Rd",
@@ -21633,22 +21473,6 @@
       "claimed": false
     },
     {
-      "id": "yellowhead-sandblast-paint-renovations",
-      "name": "YELLOWHEAD SANDBLAST & PAINT",
-      "category": "renovations-contractors",
-      "zone": "Emerald Hills",
-      "address": "353 116 Ave",
-      "phone": "780-449-1340",
-      "website": "",
-      "hours": "",
-      "blurb": "Residential renovation and contracting services in Emerald Hills.",
-      "lat": 53.56818,
-      "lon": -113.35427,
-      "source": "Strathcona County Open Data",
-      "featured": false,
-      "claimed": false
-    },
-    {
       "id": "yoga-coming-soon-gyms-youth-s",
       "name": "Yoga (coming soon)",
       "category": "gyms-youth-sports",
@@ -21665,8 +21489,8 @@
       "claimed": false
     },
     {
-      "id": "yoga-for-today-ltd-gyms-youth-s",
-      "name": "Yoga for Today Ltd.",
+      "id": "yoga-for-today-gyms-youth-s",
+      "name": "Yoga for Today",
       "category": "gyms-youth-sports",
       "zone": "Baseline/Wye Corridor",
       "address": "206, 2016 Sherwood Dr",
