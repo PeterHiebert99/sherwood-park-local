@@ -35,6 +35,7 @@
 .dispatch-band { background: var(--spl-cobalt); color: #ffffff; padding: 54px 0 42px; text-align: center; }
 .dispatch-band.compact { padding: 38px 0 32px; }
 .dispatch-band h1, .dispatch-band h2 { font-family: var(--spl-font-display); font-variation-settings: var(--spl-display-axes); font-size: clamp(28px, 4vw, 42px); line-height: 1.1; font-weight: 600; max-width: 700px; margin: 0 auto 12px; color: #ffffff; }
+.dispatch-eyebrow { display: inline-block; font-family: var(--spl-font-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.84); border-bottom: 1px solid rgba(255,255,255,0.38); padding-bottom: 4px; margin-bottom: 14px; }
 .dispatch-deck { font-size: 15.5px; color: rgba(255,255,255,0.88); max-width: 570px; margin: 0 auto 24px; line-height: 1.48; }
 .dispatch-form { display: flex; justify-content: center; gap: 10px; max-width: 470px; margin: 0 auto; }
 .dispatch-form input { flex: 1; min-width: 0; border: 0; height: 46px; padding: 0 15px; font-size: 14.5px; color: #111111; background: #ffffff; border-radius: 0; }

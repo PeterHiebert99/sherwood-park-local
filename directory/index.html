@@ -81,6 +81,7 @@
     </main>
     <section class="dispatch-band compact" id="subscribe">
   <div class="container">
+    <div class="dispatch-eyebrow">The Sherwood Park Buzz · Mon &amp; Thu Email by Sherwood Park Local</div>
     <h2>Get Sherwood Park openings &amp; weekend events twice a week.</h2>
     <p class="dispatch-deck">Monday openings, council watch, and hidden gems, plus Thursday weekend events across Sherwood Park and Strathcona County. Zero filler.</p>
     <form class="dispatch-form js-sub-form">
@@ -88,7 +89,7 @@
       <button type="submit">Join Free</button>
     </form>
     <div class="dispatch-ok js-sub-status" style="display:none" role="status"></div>
-    <p class="dispatch-casl">Express consent (CASL): by subscribing, you agree to receive twice-weekly local emails from Sherwood Park Local, Sherwood Park, AB. Unsubscribe in one click anytime. <a href="/sherwood-park-local/privacy/">Privacy Policy (Alberta PIPA)</a>.</p>
+    <p class="dispatch-casl">Express consent (CASL): by subscribing, you agree to receive The Sherwood Park Buzz (twice-weekly local emails from Sherwood Park Local, Sherwood Park, AB). Unsubscribe in one click anytime. <a href="/sherwood-park-local/privacy/">Privacy Policy (Alberta PIPA)</a>.</p>
   </div>
 </section>
     
@@ -98,7 +99,7 @@
       <div class="footer-grid">
         <div>
           <div class="spl-display" style="font-size:22px;font-weight:700;margin-bottom:8px">Sherwood Park Local</div>
-          <p style="margin:0 0 12px;color:rgba(255,255,255,0.8);max-width:360px;line-height:1.5">Independent twice-weekly newsletter, cleaned 25-category local business directory, and seasonal guides for Sherwood Park &amp; Strathcona County, Alberta.</p>
+          <p style="margin:0 0 12px;color:rgba(255,255,255,0.8);max-width:360px;line-height:1.5">Home of The Sherwood Park Buzz (twice-weekly local newsletter), our cleaned 25-category business directory, and seasonal guides for Sherwood Park &amp; Strathcona County, Alberta.</p>
           <div class="spl-mono" style="font-size:11px;color:rgba(255,255,255,0.68)">Sherwood Park, AB · hello@sherwoodparklocal.ca</div>
         </div>
         <div>
@@ -132,7 +133,7 @@ document.querySelectorAll('.js-sub-form').forEach(form => {
     const emailInput = form.querySelector('input[type="email"]');
     const status = form.parentElement.querySelector('.js-sub-status');
     if (status) {
-      status.textContent = 'Confirmed for Monday & Thursday dispatches: ' + emailInput.value + ' (launch signup queued — Kit ESP wiring active on domain launch).';
+      status.textContent = 'Confirmed for The Sherwood Park Buzz (Mon & Thu dispatches): ' + emailInput.value + ' (launch signup queued — Kit ESP wiring active on domain launch).';
       status.style.display = 'inline-block';
     }
     emailInput.value = '';
